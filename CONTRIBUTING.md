@@ -6,7 +6,7 @@ Thanks for adding to the skill layer. A good skill turns a GTM play that works i
 
 1. Fork the repo and create `skills/<skill-name>/SKILL.md`. Use lowercase words joined by hyphens for the name.
 2. Start from the template below.
-3. Only use tools listed in [llms.txt](https://tryingrow.com/llms.txt) or the [catalog](https://tryingrow.com/catalog.json), with the price shown there.
+3. Only use tools listed in [llms-full.txt](https://tryingrow.com/llms-full.txt), and link to it for prices instead of copying them.
 4. Run the skill once end to end with your own key, and paste what it returned and what it cost in the pull request.
 5. Add a row for it to the table in `README.md`, under the right group.
 
