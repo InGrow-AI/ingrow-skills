@@ -119,7 +119,7 @@ Turning an add-on on charges its per-prospect price once for each prospect it wa
 
 ## Data APIs
 
-Every data API is also an MCP tool, for example `linkedinGetProfile`, `linkedinGetCompanyPosts`, `twitterSearch`, `glassdoorGetCompanyReviews`, `webTrafficGetWebsiteTraffic`, `secSearchFormD` and `contactsGetEmail`. The full list, with bodies and prices, is in llms-full.txt. Prefer data InGrow already saved before paying for a live call:
+Every data API is also an MCP tool, for example `linkedinGetProfile`, `linkedinGetCompanyPosts`, `twitterSearch`, `glassdoorGetCompanyReviews`, `webTrafficGetWebsiteTraffic`, `secSearchFormD` and `tregGetEmail`, `tregFindPhone`, `blitzSearchCompanies`, `blitzSearchPeople`. The full list, with bodies and prices, is in llms-full.txt. Prefer data InGrow already saved before paying for a live call:
 - `linkedin_company_events` holds each company's latest funding, news, articles and web traffic;
 - `executeSql` reads the organization's own tables;
 - `getDatabaseSchema` shows the columns.
